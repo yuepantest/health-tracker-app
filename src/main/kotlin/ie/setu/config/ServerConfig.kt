@@ -19,13 +19,25 @@ class ServerConfig {
      */
     fun startJavalinService(): Javalin {
         val app = Javalin.create { config ->
+
+            // Allow the front-end app (a different domain on OpenShift) to call this REST API.
+            // To test quickly you can replace the rule with: it.anyHost()
+            config.bundledPlugins.enableCors { cors ->
+                cors.addRule {
+                    it.allowHost("https://health-tracker-app-git-agile-26-pan-yue.apps.ocp-rh-ai.waltoninstitute.ie")
+                }
+            }
+
             config.registerPlugin(
                 JavalinVuePlugin { vue ->
                     vue.vueInstanceNameInJs = "app"
                 })
             config.staticFiles.add("/META-INF/resources")
+
+            // Return a real 500 instead of an empty 200 when something goes wrong
             config.routes.exception(Exception::class.java) { e, ctx ->
                 e.printStackTrace()
+                ctx.status(500).json("500 - Internal Server Error")
             }
             config.routes.error(404) { ctx ->
                 ctx.json("404 - Not Found")
@@ -41,7 +53,6 @@ class ServerConfig {
      * @param config
      */
     private fun registerRoutes(config: JavalinConfig) {
-
 
         // The @routeComponent that we added in layout.html earlier will be replaced
         // by the String inside the VueComponent. This means a call to / will load
@@ -62,14 +73,14 @@ class ServerConfig {
         config.routes.get("/activities", VueComponent("<activity-overview></activity-overview>"))
         config.routes.get("/activities/{activity-id}", VueComponent("<activity-profile></activity-profile>"))
 
-        // 新增 activity metrics 页面
+        // activity metrics pages
         config.routes.get("/activity-metrics", VueComponent("<activity-metric-overview></activity-metric-overview>"))
         config.routes.get(
             "/activity-metrics/{activity-metric-id}",
             VueComponent("<activity-metric-profile></activity-metric-profile>")
         )
     }
-    
+
     /**
      * Returns the remote assigned port
      *
