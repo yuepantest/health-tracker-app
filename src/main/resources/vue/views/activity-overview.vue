@@ -34,7 +34,7 @@
               <td>
                 <a v-if="activity.userId" :href="`/users/${activity.userId}`"
                    class="text-decoration-none">
-                  User #{{ activity.userId }}
+                  UserID: {{ activity.userId }}
                 </a>
                 <span v-else>-</span>
               </td>
