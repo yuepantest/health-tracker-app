@@ -44,7 +44,7 @@
           <div v-if="activities.length > 1" class="row g-2 mb-3">
             <div class="col-md-4">
               <div class="chart-box">
-                <h6 class="chart-title">Calories %</h6>
+                <h6 class="chart-title">Calories</h6>
                 <div class="chart-canvas-sm">
                   <canvas id="pieCalories"></canvas>
                 </div>
@@ -52,7 +52,7 @@
             </div>
             <div class="col-md-4">
               <div class="chart-box">
-                <h6 class="chart-title">Water %</h6>
+                <h6 class="chart-title">Water</h6>
                 <div class="chart-canvas-sm">
                   <canvas id="pieWater"></canvas>
                 </div>
@@ -60,7 +60,7 @@
             </div>
             <div class="col-md-4">
               <div class="chart-box">
-                <h6 class="chart-title">Electrolytes %</h6>
+                <h6 class="chart-title">Electrolytes</h6>
                 <div class="chart-canvas-sm">
                   <canvas id="pieElectrolytes"></canvas>
                 </div>
@@ -154,6 +154,14 @@ app.component("user-activity-overview", {
       this.chartInstances.forEach(c => c && c.destroy());
       this.chartInstances = [];
     },
+    // 计算百分比并生成带百分号的图例
+    buildPercentLegend: function (dataArr, labels) {
+      const total = dataArr.reduce((sum, val) => sum + Number(val || 0), 0);
+      return dataArr.map((val, idx) => {
+        const pct = total > 0 ? Math.round((Number(val || 0) / total) * 100) : 0;
+        return `${labels[idx]} ${pct}%`;
+      });
+    },
     renderCharts: function () {
       if (typeof Chart === "undefined") return;
       this.destroyCharts();
@@ -193,12 +201,15 @@ app.component("user-activity-overview", {
         pieConfigs.forEach(cfg => {
           const ctx = document.getElementById(cfg.id);
           if (!ctx) return;
+          const dataValues = totals.map(t => t[cfg.key]);
+          const percentLabels = this.buildPercentLegend(dataValues, labels);
+
           this.chartInstances.push(new Chart(ctx, {
             type: "pie",
             data: {
-              labels: labels,
+              labels: percentLabels,
               datasets: [{
-                data: totals.map(t => t[cfg.key]),
+                data: dataValues,
                 backgroundColor: [
                   "#0d6efd", "#20c997", "#fd7e14", "#6f42c1", "#dc3545", "#ffc107"
                 ]
@@ -208,7 +219,21 @@ app.component("user-activity-overview", {
               responsive: true,
               maintainAspectRatio: false,
               plugins: {
-                legend: {position: "bottom", labels: {boxWidth: 12, font: {size: 11}}}
+                legend: {
+                  position: "bottom",
+                  labels: {boxWidth: 12, font: {size: 11}}
+                },
+                tooltip: {
+                  callbacks: {
+                    label: function (context) {
+                      const label = context.label || "";
+                      const value = context.raw || 0;
+                      const total = context.dataset.data.reduce((a, b) => a + Number(b || 0), 0);
+                      const pct = total > 0 ? Math.round((value / total) * 100) : 0;
+                      return `${label} (${value.toLocaleString()} / ${pct}%)`;
+                    }
+                  }
+                }
               }
             }
           }));
