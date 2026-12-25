@@ -6,7 +6,12 @@
   <component name="ChangeListManager">
     <list default="true" id="38838506-60ff-42c0-b22a-5a507d3fe75d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/kotlin/ie/setu/config/ServerConfig.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/kotlin/ie/setu/config/ServerConfig.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/activity-metric-overview.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/activity-metric-overview.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/activity-metric-profile.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/activity-metric-profile.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/activity-overview.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/activity-overview.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/activity-profile.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/activity-profile.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/user-activity-overview.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/user-activity-overview.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/user-profile.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/user-profile.vue" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,37 +21,37 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "yuepantest"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;yuepantest&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/yuepantest/health-tracker-app.git",
-    "accountId": "e5a30c91-7452-4616-a5c1-4897cd738519"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/yuepantest/health-tracker-app.git&quot;,
+    &quot;accountId&quot;: &quot;e5a30c91-7452-4616-a5c1-4897cd738519&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.006592924185747" />
-      <entry key="MS500" value="4.216751489269011" />
-      <entry key="S2" value="8.457173482616268" />
-      <entry key="S5" value="16.28137087867677" />
-      <entry key="S10" value="28.265696500688644" />
-      <entry key="S30" value="55.948622549564114" />
-      <entry key="S60" value="71.02628772146483" />
-      <entry key="M2" value="83.68233558107339" />
-      <entry key="M5" value="109.43725563209709" />
-      <entry key="M10" value="140.04230087087979" />
-      <entry key="M15" value="166.58352382208147" />
-      <entry key="M30" value="227.4361907351976" />
-      <entry key="H1" value="289.5706045476369" />
-      <entry key="H2" value="335.7726034996711" />
-      <entry key="H4" value="364.20711423261463" />
-      <entry key="D1" value="391.20217385401776" />
-      <entry key="W1" value="396.16318149065023" />
+      <entry key="MS100" value="1.0000004449048001" />
+      <entry key="MS500" value="1.0536603397784727" />
+      <entry key="S2" value="1.4842263852727555" />
+      <entry key="S5" value="2.107201449400029" />
+      <entry key="S10" value="4.060218250478915" />
+      <entry key="S30" value="10.468549649652122" />
+      <entry key="S60" value="14.914816545228094" />
+      <entry key="M2" value="19.674480986053858" />
+      <entry key="M5" value="26.99189327633262" />
+      <entry key="M10" value="35.08816898247916" />
+      <entry key="M15" value="48.39037661023238" />
+      <entry key="M30" value="110.11652702414614" />
+      <entry key="H1" value="218.5673267284447" />
+      <entry key="H2" value="329.4270710032411" />
+      <entry key="H4" value="410.71212896747966" />
+      <entry key="D1" value="497.2228689209506" />
+      <entry key="W1" value="514.1192571736659" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -68,57 +73,58 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.9303738085056337" />
-      <entry key="MS500" value="4.1538864768352095" />
-      <entry key="S2" value="8.423453435449188" />
-      <entry key="S5" value="16.258203492587622" />
-      <entry key="S10" value="28.247833784559752" />
-      <entry key="S30" value="55.9375969709614" />
-      <entry key="S60" value="71.01933652285788" />
-      <entry key="M2" value="83.67823094507574" />
-      <entry key="M5" value="109.4350625591726" />
-      <entry key="M10" value="140.04086836484683" />
-      <entry key="M15" value="166.58237126851523" />
-      <entry key="M30" value="227.43538400823164" />
-      <entry key="H1" value="289.5700819920822" />
-      <entry key="H2" value="335.77229761743126" />
-      <entry key="H4" value="364.20694752175524" />
-      <entry key="D1" value="391.20214388585305" />
-      <entry key="W1" value="396.1631771521148" />
+      <entry key="MS100" value="1.5114527736511681E-5" />
+      <entry key="MS500" value="0.15262267788429476" />
+      <entry key="S2" value="1.0350867814183373" />
+      <entry key="S5" value="1.8810065472670732" />
+      <entry key="S10" value="3.907938469900392" />
+      <entry key="S30" value="10.378098853933917" />
+      <entry key="S60" value="14.853209198359849" />
+      <entry key="M2" value="19.632092563072796" />
+      <entry key="M5" value="26.967560605216672" />
+      <entry key="M10" value="35.07358372080127" />
+      <entry key="M15" value="48.37987467322359" />
+      <entry key="M30" value="110.11065115630618" />
+      <entry key="H1" value="218.56407441245594" />
+      <entry key="H2" value="329.42531080305616" />
+      <entry key="H4" value="410.7112027971458" />
+      <entry key="D1" value="497.2227066432455" />
+      <entry key="W1" value="514.1192337734299" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 5
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="3NxjlpdU8FiMV9btDPtNkDkKA49" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Kotlin.AppKt.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "ts.external.directory.path": "D:\\Jave\\IntelliJ\\IntelliJ IDEA 2026.1.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Kotlin.AppKt.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/SETU/WorkSpace/health-tracker-app&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\Jave\\IntelliJ\\IntelliJ IDEA 2026.1.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -135,6 +141,8 @@
       <option name="presentableId" value="Default" />
       <updated>1798195767136</updated>
       <workItem from="1798195768977" duration="3084000" />
+      <workItem from="1798200376201" duration="49000" />
+      <workItem from="1798210264147" duration="2688000" />
     </task>
     <servers />
   </component>

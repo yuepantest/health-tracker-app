@@ -35,7 +35,7 @@
       <div class="card-footer bg-white pb-4">
         <div class="d-flex justify-content-between align-items-center mb-3">
           <p class="text-muted small mb-0" v-if="activities.length === 0">No activities yet...</p>
-          <p class="text-muted small mb-0" v-if="activities.length > 0">Activities so far ({{ activities.length }})</p>
+          <p class="text-muted small mb-0" v-if="activities.length > 0">Activities ({{ activities.length }})</p>
         </div>
 
         <!-- 图表区域 -->

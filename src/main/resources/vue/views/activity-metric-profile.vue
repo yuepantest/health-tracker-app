@@ -48,17 +48,17 @@
 
           <div class="row g-3 mt-2">
             <div class="col-md-4">
-              <label class="form-label fw-medium small text-muted">Calories</label>
+              <label class="form-label fw-medium small text-muted">Calories(kcal)</label>
               <input type="number" class="form-control form-control-lg"
                      v-model.number="activityMetric.calories" placeholder="Calories"/>
             </div>
             <div class="col-md-4">
-              <label class="form-label fw-medium small text-muted">Electrolytes</label>
+              <label class="form-label fw-medium small text-muted">Electrolytes(mg)</label>
               <input type="number" class="form-control form-control-lg"
                      v-model.number="activityMetric.electrolytes" placeholder="Electrolytes"/>
             </div>
             <div class="col-md-4">
-              <label class="form-label fw-medium small text-muted">Water</label>
+              <label class="form-label fw-medium small text-muted">Water(ml)</label>
               <input type="number" class="form-control form-control-lg"
                      v-model.number="activityMetric.water" placeholder="Water"/>
             </div>

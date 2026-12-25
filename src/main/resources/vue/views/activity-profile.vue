@@ -39,13 +39,6 @@
                 {{ activity.id }}
               </div>
             </div>
-
-            <div class="col-md-9">
-              <label class="form-label fw-medium small text-muted">Description</label>
-              <div class="form-control form-control-lg bg-light readonly-box">
-                {{ activity.description }}
-              </div>
-            </div>
           </div>
 
           <!-- 第二排：Activity Metric + Duration + Intensity -->
@@ -57,20 +50,20 @@
                       @change="onMetricChanged">
                 <option :value="null" disabled>Select an activity metric</option>
                 <option v-for="metric in activityMetrics" :key="metric.id" :value="metric.id">
-                  {{ metric.description }} ({{ metric.calories }} kcal, {{ metric.electrolytes }} electrolytes, {{ metric.water }} water)
+                  {{ metric.description }}
                 </option>
               </select>
             </div>
 
             <div class="col-md-3">
-              <label class="form-label fw-medium small text-muted">Duration</label>
+              <label class="form-label fw-medium small text-muted">Duration(per day)</label>
               <select class="form-select form-select-lg"
                       v-model.number="activity.duration">
-                <option :value="1">1 hour</option>
-                <option :value="2">2 hours</option>
-                <option :value="3">3 hours</option>
-                <option :value="4">4 hours</option>
-                <option :value="5">5 hours</option>
+                <option :value="1">1 hour per day</option>
+                <option :value="2">2 hours per day</option>
+                <option :value="3">3 hours per day</option>
+                <option :value="4">4 hours per day</option>
+                <option :value="5">5 hours per day</option>
               </select>
             </div>
 

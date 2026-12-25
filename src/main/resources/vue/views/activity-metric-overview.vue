@@ -16,15 +16,15 @@
               <input type="text" class="form-control" v-model="formData.description" placeholder="Description"/>
             </div>
             <div class="col-md-3">
-              <label class="form-label small text-muted">Calories</label>
+              <label class="form-label small text-muted">Calories(kcal)</label>
               <input type="number" class="form-control" v-model.number="formData.calories" placeholder="Calories"/>
             </div>
             <div class="col-md-3">
-              <label class="form-label small text-muted">Electrolytes</label>
+              <label class="form-label small text-muted">Electrolytes(mg)</label>
               <input type="number" class="form-control" v-model.number="formData.electrolytes" placeholder="Electrolytes"/>
             </div>
             <div class="col-md-3">
-              <label class="form-label small text-muted">Water</label>
+              <label class="form-label small text-muted">Water(ml)</label>
               <input type="number" class="form-control" v-model.number="formData.water" placeholder="Water"/>
             </div>
           </div>
@@ -41,9 +41,6 @@
             <a :href="`/activity-metrics/${metric.id}`" class="fw-semibold text-decoration-none text-primary">
               {{ metric.description }}
             </a>
-            <span class="text-muted ms-2">
-              ({{ metric.calories }} kcal, {{ metric.electrolytes }} electrolytes, {{ metric.water }} water)
-            </span>
           </div>
           <div class="d-flex gap-2">
             <a :href="`/activity-metrics/${metric.id}`"

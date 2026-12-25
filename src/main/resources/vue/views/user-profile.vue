@@ -35,7 +35,7 @@
       <div class="card-footer bg-white pb-4">
         <div class="d-flex justify-content-between align-items-center mb-3">
           <p class="text-muted small mb-0" v-if="activities.length === 0">No activities yet...</p>
-          <p class="text-muted small mb-0" v-if="activities.length > 0">Activities so far ({{ activities.length }})</p>
+          <p class="text-muted small mb-0" v-if="activities.length > 0">Activities ({{ activities.length }})</p>
         </div>
 
         <div class="row g-3" v-if="activities.length > 0">
@@ -44,7 +44,7 @@
               <div class="d-flex justify-content-between align-items-start">
                 <div>
                   <h6 class="mb-1 fw-bold">{{ activity.description }}</h6>
-                  <span class="text-muted small">Activity #{{ activity.id }}</span>
+                  <span class="text-muted small">Activity ID:{{ activity.id }}</span>
                 </div>
               </div>
 
@@ -63,11 +63,11 @@
                 </div>
                 <div class="col-md-2">
                   <span class="text-muted d-block">Electrolytes</span>
-                  <strong>{{ activity.electrolytes }}</strong>
+                  <strong>{{ activity.electrolytes }} mg</strong>
                 </div>
                 <div class="col-md-2">
                   <span class="text-muted d-block">Water</span>
-                  <strong>{{ activity.water }}</strong>
+                  <strong>{{ activity.water }} ml</strong>
                 </div>
                 <div class="col-md-2">
                   <span class="text-muted d-block">Metric ID</span>
@@ -77,7 +77,7 @@
 
               <div class="row g-2 mt-2 small">
                 <div class="col-md-4">
-                  <span class="text-muted d-block">Date</span>
+                  <span class="text-muted d-block">Date Started</span>
                   <strong>{{ formatDate(activity.started) }}</strong>
                 </div>
                 <div class="col-md-4">

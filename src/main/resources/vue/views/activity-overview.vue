@@ -38,11 +38,11 @@
                 </a>
                 <span v-else>-</span>
               </td>
-              <td>{{ activity.duration }}h</td>
+              <td>{{ activity.duration }}h per day</td>
               <td>{{ formatIntensity(activity.intensity) }}</td>
               <td>{{ activity.calories }} kcal</td>
-              <td>{{ activity.electrolytes }}</td>
-              <td>{{ activity.water }}</td>
+              <td>{{ activity.electrolytes }} mg</td>
+              <td>{{ activity.water }} ml</td>
               <td>{{ formatDate(activity.started) }}</td>
               <td>{{ formatDate(activity.dateEnded) }}</td>
               <td class="text-end">
