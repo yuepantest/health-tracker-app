@@ -56,7 +56,7 @@
             </div>
 
             <div class="col-md-3">
-              <label class="form-label fw-medium small text-muted">Duration(per day)</label>
+              <label class="form-label fw-medium small text-muted">Duration</label>
               <select class="form-select form-select-lg"
                       v-model.number="activity.duration">
                 <option :value="1">1 hour per day</option>
@@ -82,7 +82,7 @@
           <!-- 第三排：Date + Date Ended + Total Days -->
           <div class="row g-3 mt-2 align-items-end">
             <div class="col-md-4">
-              <label class="form-label fw-medium small text-muted">Date</label>
+              <label class="form-label fw-medium small text-muted">Date Started</label>
               <input type="date" class="form-control form-control-lg"
                      v-model="startedInput"/>
             </div>
