@@ -6,7 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="38838506-60ff-42c0-b22a-5a507d3fe75d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/activity-profile.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/activity-profile.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/vue/views/activity-overview.vue" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/vue/views/activity-overview.vue" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,23 +35,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.4117955086337866" />
-      <entry key="MS500" value="1.8374064875084266" />
-      <entry key="S2" value="1.9566081580918744" />
-      <entry key="S5" value="1.982411939933184" />
-      <entry key="S10" value="1.9911669587435572" />
-      <entry key="S30" value="1.9993117428965483" />
-      <entry key="S60" value="2.3581356713557096" />
-      <entry key="M2" value="8.169112279161514" />
-      <entry key="M5" value="39.92759737544744" />
-      <entry key="M10" value="75.32817649231895" />
-      <entry key="M15" value="100.2576855706188" />
-      <entry key="M30" value="171.7918031554254" />
-      <entry key="H1" value="287.5660555841429" />
-      <entry key="H2" value="408.2915067951866" />
-      <entry key="H4" value="498.6848908351483" />
-      <entry key="D1" value="596.44506773568" />
-      <entry key="W1" value="615.710096551206" />
+      <entry key="MS100" value="1.0000003927188001" />
+      <entry key="MS500" value="1.0523379054692823" />
+      <entry key="S2" value="1.4785785612055455" />
+      <entry key="S5" value="1.782159730849846" />
+      <entry key="S10" value="2.0602591382972273" />
+      <entry key="S30" value="2.900753060086589" />
+      <entry key="S60" value="8.226476896286576" />
+      <entry key="M2" value="29.38637143316019" />
+      <entry key="M5" value="86.94480743094717" />
+      <entry key="M10" value="144.14445821790295" />
+      <entry key="M15" value="180.37006968463186" />
+      <entry key="M30" value="264.9070430577881" />
+      <entry key="H1" value="389.3539634880874" />
+      <entry key="H2" value="517.9114465865027" />
+      <entry key="H4" value="614.5786197896069" />
+      <entry key="D1" value="719.6713747729237" />
+      <entry key="W1" value="740.4494930941752" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -73,23 +73,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.4855448152513896" />
-      <entry key="MS500" value="1.3245397100757619" />
-      <entry key="S2" value="1.7889976847408344" />
-      <entry key="S5" value="1.911446444054081" />
-      <entry key="S10" value="1.9549967563035728" />
-      <entry key="S30" value="1.987098322361173" />
-      <entry key="S60" value="2.351909184670017" />
-      <entry key="M2" value="8.164399099043722" />
-      <entry key="M5" value="39.919587209273814" />
-      <entry key="M10" value="75.31966290057842" />
-      <entry key="M15" value="100.25017626904607" />
-      <entry key="M30" value="171.7866461363316" />
-      <entry key="H1" value="287.5628984528182" />
-      <entry key="H2" value="408.289712185216" />
-      <entry key="H4" value="498.6839235774256" />
-      <entry key="D1" value="596.4448948767777" />
-      <entry key="W1" value="615.7100715412524" />
+      <entry key="MS100" value="0.3208565319650178" />
+      <entry key="MS500" value="0.832288962406471" />
+      <entry key="S2" value="1.3793420432559305" />
+      <entry key="S5" value="1.7162025832301622" />
+      <entry key="S10" value="1.9874730473051117" />
+      <entry key="S30" value="2.8408991378033264" />
+      <entry key="S60" value="8.18621422273046" />
+      <entry key="M2" value="29.360934997128652" />
+      <entry key="M5" value="86.92900646246251" />
+      <entry key="M10" value="144.13205951642007" />
+      <entry key="M15" value="180.3597230871319" />
+      <entry key="M30" value="264.9001754331173" />
+      <entry key="H1" value="389.3498231304394" />
+      <entry key="H2" value="517.9091161395916" />
+      <entry key="H4" value="614.5773711152225" />
+      <entry key="D1" value="719.6711528463468" />
+      <entry key="W1" value="740.449461016945" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -101,30 +101,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Kotlin.AppKt.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "work-branch",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/SETU/WorkSpace/health-tracker-app",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "ts.external.directory.path": "D:\\Jave\\IntelliJ\\IntelliJ IDEA 2026.1.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Kotlin.AppKt.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;work-branch&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/SETU/WorkSpace/health-tracker-app&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;D:\\Jave\\IntelliJ\\IntelliJ IDEA 2026.1.2\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -142,7 +142,8 @@
       <updated>1798195767136</updated>
       <workItem from="1798195768977" duration="3084000" />
       <workItem from="1798200376201" duration="49000" />
-      <workItem from="1798210264147" duration="3244000" />
+      <workItem from="1798210264147" duration="3362000" />
+      <workItem from="1798220579630" duration="504000" />
     </task>
     <servers />
   </component>
