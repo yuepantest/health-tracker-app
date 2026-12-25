@@ -1,0 +1,230 @@
+openapi: 3.0.0
+
+info:
+  version: 1.0.0
+  title: Health Tracker API
+  description: This API provides endpoints for handling CRUD operations on the Health Tracker data.
+  contact:
+    name: Pan Yue
+    email: 20120620@setu.ie
+
+paths:
+  /api/users:
+    get:
+      responses:
+        '200':
+          description: This is a list of the users in the app
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/User'
+        '404':
+          description: No users found
+    post:
+      description: Add a user to the app
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/User'
+      responses:
+        '201':
+          description: The user has been created
+  /api/users/email/{email}:
+    get:
+      parameters:
+        - in: path
+          name: email
+          required: true
+          schema:
+            type: string
+            example: joe@soap.com
+      responses:
+        '200':
+          description: This is a user found by email
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '404':
+          description: User not found
+  /api/users/{user-id}:
+    get:
+      parameters:
+        - $ref: '#/components/parameters/UserIdPath'
+      responses:
+        '200':
+          description: This is a specific user in the app
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+        '404':
+          description: User not found
+    delete:
+      parameters:
+        - $ref: '#/components/parameters/UserIdPath'
+      responses:
+        '204':
+          description: The user has been deleted
+        '404':
+          description: User not found
+    patch:
+      parameters:
+        - $ref: '#/components/parameters/UserIdPath'
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/User'
+      responses:
+        '204':
+          description: The user has been updated
+        '404':
+          description: User not found
+  /api/users/{user-id}/activities:
+    get:
+      parameters:
+        - $ref: '#/components/parameters/UserIdPath'
+      responses:
+        '200':
+          description: This is a list of activities for the user
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Activity'
+        '404':
+          description: User or activities not found
+    delete:
+      parameters:
+        - $ref: '#/components/parameters/UserIdPath'
+      responses:
+        '204':
+          description: The activities for the user have been deleted
+        '404':
+          description: User or activities not found
+  /api/activities:
+    get:
+      responses:
+        '200':
+          description: This is a list of activities
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Activity'
+        '404':
+          description: No activities found
+    post:
+      description: Add an activity to the app
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Activity'
+      responses:
+        '201':
+          description: The activity has been created
+        '404':
+          description: User not found
+  /api/activities/{activity-id}:
+    get:
+      parameters:
+        - in: path
+          name: activity-id
+          required: true
+          schema:
+            type: integer
+            example: 1234
+      responses:
+        '200':
+          description: This is a specific activity in the app
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Activity'
+        '404':
+          description: Activity not found
+    delete:
+      parameters:
+        - in: path
+          name: activity-id
+          required: true
+          schema:
+            type: integer
+            example: 1234
+      responses:
+        '204':
+          description: The activity has been deleted
+        '404':
+          description: Activity not found
+    patch:
+      parameters:
+        - in: path
+          name: activity-id
+          required: true
+          schema:
+            type: integer
+            example: 1234
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Activity'
+      responses:
+        '204':
+          description: The activity has been updated
+        '404':
+          description: Activity not found
+
+components:
+  parameters:
+    UserIdPath:
+      in: path
+      name: user-id
+      description: User id path parameter
+      required: true
+      schema:
+        type: integer
+        example: 3232
+  schemas:
+    User:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 3232
+        name:
+          type: string
+          example: Joe Soap
+        email:
+          type: string
+          example: joe@soap.com
+    Activity:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 1234
+        description:
+          type: string
+          example: Running
+        duration:
+          type: number
+          format: double
+          example: 45.5
+        calories:
+          type: integer
+          example: 350
+        started:
+          type: string
+          format: date-time
+          example: "2023-10-25T10:00:00Z"
+        userId:
+          type: integer
+          example: 3232
